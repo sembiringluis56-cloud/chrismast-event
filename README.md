@@ -1,23 +1,20 @@
-# Elegant Christmas HD — Premium Edition
+# Elegant Christmas HD — Name Edition
 
-Website Natal interaktif responsif menggunakan HTML, CSS, dan JavaScript murni.
+Versi ini meminta pengunjung mengetik nama sendiri sebelum membuka pertanyaan dan ucapan Natal.
 
-## File
-- `index.html` — struktur halaman
-- `style.css` — desain premium dan responsif
-- `script.js` — pertanyaan, musik original, salju, dan berbagi
-- `christmas-hero.png` — gambar latar HD
+## File yang wajib di-upload ke root repository
+- index.html
+- style.css
+- script.js
+- christmas-hero.png
 
-## Jalankan lokal
-Buka folder ini di VS Code, lalu jalankan `index.html` menggunakan Live Server.
+## Update GitHub Pages
+1. Ekstrak ZIP.
+2. Buka repository GitHub `merry-christmas`.
+3. Upload keempat file di atas ke root repository.
+4. Jika diminta, pilih **Commit changes** dan **Replace files**.
+5. Tunggu beberapa menit, lalu refresh website dengan Ctrl+F5.
 
-## Personalisasi nama penerima
-Tambahkan parameter `?to=Nama` pada URL. Contoh:
-`https://USERNAME.github.io/merry-christmas/?to=Andi`
+PENTING: `christmas-hero.png` harus ikut di-upload karena dipakai sebagai background.
 
-Nama akan tampil di halaman pembuka dan ucapan akhir.
-
-## Upload ke GitHub Pages
-Upload SEMUA file di folder ini ke root repository GitHub. Pastikan `index.html`, `style.css`, `script.js`, dan `christmas-hero.png` berada sejajar. Aktifkan Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
-
-Catatan musik: melodi instrumental dibuat secara original dengan Web Audio API. Browser memerlukan klik pengguna sebelum audio boleh dimainkan.
+Musik instrumental dibuat original menggunakan Web Audio API. Browser hanya mengizinkan musik dimulai setelah pengunjung menekan tombol.

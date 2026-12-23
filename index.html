@@ -4,33 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081525">
-  <meta name="description" content="Sebuah kejutan Natal kecil untukmu. Merry Christmas!">
-  <title>Merry Christmas — A Little Surprise</title>
+  <meta name="description" content="Kejutan dan ucapan Natal personal untukmu.">
+  <title>Merry Christmas — A Surprise For You</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient"></div>
   <div class="snow" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="Merry Christmas home"><span>✳</span> Merry Christmas</a>
-    <button class="music-toggle" id="musicBtn" type="button"><span class="music-icon">♫</span><span id="musicLabel">Putar musik</span></button>
+    <a class="brand" href="#" aria-label="Merry Christmas"><span>✳</span> Merry Christmas</a>
+    <button class="music-toggle" id="musicBtn" type="button">♫ <span id="musicLabel">Putar musik</span></button>
   </header>
 
   <main>
     <section class="hero screen active" id="home">
       <div class="hero-shade"></div>
       <div class="hero-content">
-        <p class="eyebrow reveal-up">A LITTLE CHRISTMAS SURPRISE</p>
+        <p class="eyebrow">A LITTLE CHRISTMAS SURPRISE</p>
         <div class="hero-sparkle">✦</div>
         <h1 class="hero-title">Merry<br><em>Christmas</em></h1>
         <div class="gold-rule"><span>❄</span></div>
-        <p class="hero-subtitle">Ada kehangatan dan pesan kecil yang menunggumu.</p>
-        <p class="recipient-line" id="recipientLine"></p>
-        <button class="main-button" id="openBtn">Buka Pesan <span>→</span></button>
-        <p class="scroll-hint">SCROLL KE BAWAH <span>⌄</span></p>
+        <p class="hero-subtitle">Sebuah kejutan kecil sudah disiapkan untukmu.</p>
+        <form class="name-form" id="nameForm">
+          <label for="guestName">Sebelum lanjut, siapa nama kamu?</label>
+          <input id="guestName" name="guestName" type="text" maxlength="32" autocomplete="given-name" placeholder="Ketik nama kamu di sini..." required>
+          <button class="main-button" type="submit">Buka Kejutan <span>→</span></button>
+          <p class="input-note">Namamu akan muncul di dalam ucapan Natal ❤️</p>
+        </form>
+        <p class="scroll-hint">A LITTLE MAGIC IS WAITING <span>⌄</span></p>
       </div>
       <div class="hero-bottom-note">MAY YOUR DAYS BE MERRY & BRIGHT</div>
     </section>
@@ -39,7 +42,7 @@
       <div class="section-card">
         <p class="eyebrow" id="progress">A LITTLE CHRISTMAS GAME · 01 / 04</p>
         <div class="small-star">✧</div>
-        <p class="kicker">BEFORE YOUR CHRISTMAS WISH</p>
+        <p class="kicker">NICE TO MEET YOU, <span id="guestGreeting">FRIEND</span></p>
         <h2 id="question">Apa hal yang paling kamu sukai dari Natal?</h2>
         <p class="hint" id="hint">Pilih jawaban yang paling cocok denganmu.</p>
         <div class="answers" id="answers"></div>
@@ -52,21 +55,19 @@
       <div class="final-card">
         <p class="eyebrow">A WISH FROM THE HEART</p>
         <div class="final-star">✦</div>
-        <p class="kicker">WITH LOVE & WARMTH</p>
-        <h2>Merry<br><em>Christmas!</em></h2>
-        <p class="to-line" id="toLine"></p>
+        <p class="kicker">MERRY CHRISTMAS,</p>
+        <h2 id="finalName">FRIEND</h2>
         <div class="gold-rule"><span>❄</span></div>
         <p class="wish">Semoga damai dan sukacita Natal memenuhi hatimu. Kiranya setiap langkahmu dipenuhi harapan baru, kesehatan, kasih, dan kebahagiaan bersama orang-orang tersayang.</p>
         <p class="script">Have a blessed Christmas</p>
         <div class="final-actions">
           <button class="main-button" id="shareBtn">Bagikan Ucapan <span>↗</span></button>
-          <button class="quiet-button" id="againBtn">Ulangi kejutan ↻</button>
+          <button class="quiet-button" id="againBtn">Buat ucapan untuk orang lain ↻</button>
         </div>
         <p class="signature">MADE WITH A LITTLE CHRISTMAS MAGIC ✨</p>
       </div>
     </section>
   </main>
-
   <footer>© <span id="year"></span> · A LITTLE CHRISTMAS SURPRISE</footer>
   <script src="script.js"></script>
 </body>
