@@ -1,60 +1,73 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#102b23" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081525">
+  <meta name="description" content="Sebuah kejutan Natal kecil untukmu. Merry Christmas!">
   <title>Merry Christmas — A Little Surprise</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="ambient"></div>
   <div class="snow" aria-hidden="true"></div>
-  <main class="scene">
-    <section class="panel intro active" id="intro">
-      <div class="eyebrow">A LITTLE CHRISTMAS SURPRISE</div>
-      <div class="ornament">✦</div>
-      <div class="tree" aria-hidden="true">
-        <span class="star">✦</span><span class="tree-layer one"></span>
-        <span class="tree-layer two"></span><span class="tree-layer three"></span>
-        <span class="trunk"></span><i class="light l1"></i><i class="light l2"></i><i class="light l3"></i>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Merry Christmas home"><span>✳</span> Merry Christmas</a>
+    <button class="music-toggle" id="musicBtn" type="button"><span class="music-icon">♫</span><span id="musicLabel">Putar musik</span></button>
+  </header>
+
+  <main>
+    <section class="hero screen active" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal-up">A LITTLE CHRISTMAS SURPRISE</p>
+        <div class="hero-sparkle">✦</div>
+        <h1 class="hero-title">Merry<br><em>Christmas</em></h1>
+        <div class="gold-rule"><span>❄</span></div>
+        <p class="hero-subtitle">Ada kehangatan dan pesan kecil yang menunggumu.</p>
+        <p class="recipient-line" id="recipientLine"></p>
+        <button class="main-button" id="openBtn">Buka Pesan <span>→</span></button>
+        <p class="scroll-hint">SCROLL KE BAWAH <span>⌄</span></p>
       </div>
-      <p class="kicker">THE MOST WONDERFUL TIME OF THE YEAR</p>
-      <h1>A little magic<br><em>for you.</em></h1>
-      <p class="lead">Ada pesan kecil yang ingin disampaikan khusus untukmu di hari Natal ini.</p>
-      <button class="gold-button" id="startBtn">Buka kejutan <span>→</span></button>
-      <p class="tiny-note">Turn on your sound for a little extra magic</p>
+      <div class="hero-bottom-note">MAY YOUR DAYS BE MERRY & BRIGHT</div>
     </section>
 
-    <section class="panel quiz" id="quiz">
-      <div class="step-label" id="stepLabel">A MOMENT TO BEGIN · 01 / 04</div>
-      <div class="ornament">✧</div>
-      <p class="kicker">LET'S GET INTO THE SPIRIT</p>
-      <h2 id="question">Kamu suka suasana Natal?</h2>
-      <p class="lead" id="questionHint">Pilih jawaban yang paling menggambarkan dirimu.</p>
-      <div class="answers" id="answers"></div>
-      <p class="feedback" id="feedback" aria-live="polite"></p>
-      <button class="text-button" id="nextBtn" hidden>Lanjutkan <span>→</span></button>
+    <section class="quiz-section screen" id="quiz">
+      <div class="section-card">
+        <p class="eyebrow" id="progress">A LITTLE CHRISTMAS GAME · 01 / 04</p>
+        <div class="small-star">✧</div>
+        <p class="kicker">BEFORE YOUR CHRISTMAS WISH</p>
+        <h2 id="question">Apa hal yang paling kamu sukai dari Natal?</h2>
+        <p class="hint" id="hint">Pilih jawaban yang paling cocok denganmu.</p>
+        <div class="answers" id="answers"></div>
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+        <button class="next-button" id="nextBtn" hidden>Lanjutkan <span>→</span></button>
+      </div>
     </section>
 
-    <section class="panel reveal" id="reveal">
-      <div class="eyebrow">A WISH FROM THE HEART</div>
-      <div class="big-star">✦</div>
-      <p class="kicker">WITH LOVE & WARMTH</p>
-      <h2>Merry<br><em>Christmas!</em></h2>
-      <div class="gold-line"></div>
-      <p class="wish">Semoga damai dan sukacita Natal memenuhi hatimu. Kiranya setiap langkahmu dipenuhi harapan baru, kesehatan, kasih, dan kebahagiaan bersama orang-orang tersayang.</p>
-      <p class="script">Have a blessed Christmas</p>
-      <div class="reveal-actions">
-        <button class="gold-button" id="shareBtn">Bagikan ucapan <span>↗</span></button>
-        <button class="text-button" id="againBtn">Ulangi kejutan ↻</button>
+    <section class="final-section screen" id="final">
+      <div class="final-card">
+        <p class="eyebrow">A WISH FROM THE HEART</p>
+        <div class="final-star">✦</div>
+        <p class="kicker">WITH LOVE & WARMTH</p>
+        <h2>Merry<br><em>Christmas!</em></h2>
+        <p class="to-line" id="toLine"></p>
+        <div class="gold-rule"><span>❄</span></div>
+        <p class="wish">Semoga damai dan sukacita Natal memenuhi hatimu. Kiranya setiap langkahmu dipenuhi harapan baru, kesehatan, kasih, dan kebahagiaan bersama orang-orang tersayang.</p>
+        <p class="script">Have a blessed Christmas</p>
+        <div class="final-actions">
+          <button class="main-button" id="shareBtn">Bagikan Ucapan <span>↗</span></button>
+          <button class="quiet-button" id="againBtn">Ulangi kejutan ↻</button>
+        </div>
+        <p class="signature">MADE WITH A LITTLE CHRISTMAS MAGIC ✨</p>
       </div>
-      <p class="tiny-note">Made with a little Christmas magic ✨</p>
     </section>
   </main>
-  <button class="sound-toggle" id="soundBtn" aria-label="Nyalakan atau matikan musik" title="Musik">♫ <span id="soundText">Musik mati</span></button>
+
+  <footer>© <span id="year"></span> · A LITTLE CHRISTMAS SURPRISE</footer>
   <script src="script.js"></script>
 </body>
 </html>
