@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102b23" />
+  <title>Merry Christmas — A Little Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main class="scene">
+    <section class="panel intro active" id="intro">
+      <div class="eyebrow">A LITTLE CHRISTMAS SURPRISE</div>
+      <div class="ornament">✦</div>
+      <div class="tree" aria-hidden="true">
+        <span class="star">✦</span><span class="tree-layer one"></span>
+        <span class="tree-layer two"></span><span class="tree-layer three"></span>
+        <span class="trunk"></span><i class="light l1"></i><i class="light l2"></i><i class="light l3"></i>
+      </div>
+      <p class="kicker">THE MOST WONDERFUL TIME OF THE YEAR</p>
+      <h1>A little magic<br><em>for you.</em></h1>
+      <p class="lead">Ada pesan kecil yang ingin disampaikan khusus untukmu di hari Natal ini.</p>
+      <button class="gold-button" id="startBtn">Buka kejutan <span>→</span></button>
+      <p class="tiny-note">Turn on your sound for a little extra magic</p>
+    </section>
+
+    <section class="panel quiz" id="quiz">
+      <div class="step-label" id="stepLabel">A MOMENT TO BEGIN · 01 / 04</div>
+      <div class="ornament">✧</div>
+      <p class="kicker">LET'S GET INTO THE SPIRIT</p>
+      <h2 id="question">Kamu suka suasana Natal?</h2>
+      <p class="lead" id="questionHint">Pilih jawaban yang paling menggambarkan dirimu.</p>
+      <div class="answers" id="answers"></div>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+      <button class="text-button" id="nextBtn" hidden>Lanjutkan <span>→</span></button>
+    </section>
+
+    <section class="panel reveal" id="reveal">
+      <div class="eyebrow">A WISH FROM THE HEART</div>
+      <div class="big-star">✦</div>
+      <p class="kicker">WITH LOVE & WARMTH</p>
+      <h2>Merry<br><em>Christmas!</em></h2>
+      <div class="gold-line"></div>
+      <p class="wish">Semoga damai dan sukacita Natal memenuhi hatimu. Kiranya setiap langkahmu dipenuhi harapan baru, kesehatan, kasih, dan kebahagiaan bersama orang-orang tersayang.</p>
+      <p class="script">Have a blessed Christmas</p>
+      <div class="reveal-actions">
+        <button class="gold-button" id="shareBtn">Bagikan ucapan <span>↗</span></button>
+        <button class="text-button" id="againBtn">Ulangi kejutan ↻</button>
+      </div>
+      <p class="tiny-note">Made with a little Christmas magic ✨</p>
+    </section>
+  </main>
+  <button class="sound-toggle" id="soundBtn" aria-label="Nyalakan atau matikan musik" title="Musik">♫ <span id="soundText">Musik mati</span></button>
+  <script src="script.js"></script>
+</body>
+</html>
