@@ -1,0 +1,8 @@
+name = "christmas-reply"
+main = "worker.js"
+compatibility_date = "2026-12-25"
+
+[vars]
+GITHUB_OWNER = "GITHUB_USERNAME"
+GITHUB_REPO = "christmas-messages"
+ALLOWED_ORIGIN = "https://USERNAME.github.io"
