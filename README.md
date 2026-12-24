@@ -1,20 +1,11 @@
-# Elegant Christmas HD — Name Edition
+# Christmas Letter — Natural Edition
 
-Versi ini meminta pengunjung mengetik nama sendiri sebelum membuka pertanyaan dan ucapan Natal.
-
-## File yang wajib di-upload ke root repository
-- index.html
-- style.css
-- script.js
-- christmas-hero.png
+Desain dibuat lebih sederhana dan editorial: hijau pinus, kertas krem, tipografi serif, ornamen kecil, tanpa glow berlebihan dan tanpa gambar hero AI.
 
 ## Update GitHub Pages
 1. Ekstrak ZIP.
-2. Buka repository GitHub `merry-christmas`.
-3. Upload keempat file di atas ke root repository.
-4. Jika diminta, pilih **Commit changes** dan **Replace files**.
-5. Tunggu beberapa menit, lalu refresh website dengan Ctrl+F5.
+2. Upload `index.html`, `style.css`, dan `script.js` ke root repository.
+3. Pilih Replace files jika diminta, lalu Commit changes.
+4. Tunggu deploy, lalu refresh website dengan Ctrl+F5.
 
-PENTING: `christmas-hero.png` harus ikut di-upload karena dipakai sebagai background.
-
-Musik instrumental dibuat original menggunakan Web Audio API. Browser hanya mengizinkan musik dimulai setelah pengunjung menekan tombol.
+Pengunjung mengetik nama sendiri pada halaman awal. Musik instrumental pendek dibuat menggunakan Web Audio API dan mulai setelah pengunjung berinteraksi.
