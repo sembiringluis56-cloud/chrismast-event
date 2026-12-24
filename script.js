@@ -22,7 +22,7 @@ else{$("greetTitle").innerHTML="A little more joy,<br>a little more <em>magic!</
 $("quiz").classList.add("hidden");$("greeting").classList.remove("hidden");$("greeting").scrollIntoView({behavior:"smooth"})}
 $("toReply").onclick=()=>{$("greeting").classList.add("hidden");$("reply").classList.remove("hidden");$("reply").scrollIntoView({behavior:"smooth"})};
 $("replyMessage").addEventListener("input",()=>{$("charCount").textContent=`${$("replyMessage").value.length} / 1500`});
-$("replyForm").addEventListener("submit",async e=>{e.preventDefault();let msg=$("replyMessage").value.trim();if(!msg)return;let payload={name:visitor,audience:type==="parent"?"Orang Tua":"Adik",answers:picks.map((v,i)=>flows[type].qs[i][1][v]),message:msg,createdAt:new Date().toISOString()};let endpoint=window.MESSAGE_API_URL||"";
+$("replyForm").addEventListener("submit",async e=>{e.preventDefault();let msg=$("replyMessage").value.trim();if(!msg)return;let payload={name:visitor,audience:type==="parent"?"Orang Tua":"Adik",answers:picks.map((v,i)=>flows[type].qs[i][1][v]),message:msg,createdAt:new Date().toISOString()};let endpoint="https://christmas-reply.sembiringluis56.workers.dev";
 if(!endpoint){$("sendStatus").textContent="Pengiriman belum diaktifkan. Pemilik website perlu memasang endpoint sesuai panduan SETUP.md.";return}
 let btn=$("replyForm").querySelector("button");btn.disabled=true;btn.textContent="Mengirim...";
 try{let res=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});if(!res.ok)throw new Error("send failed");$("reply").classList.add("hidden");$("thanks").classList.remove("hidden");$("thanks").scrollIntoView({behavior:"smooth"})}
