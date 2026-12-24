@@ -4,7 +4,7 @@ const flows={
  ["Kapan kamu paling merasa disayangi keluarga?",["Saat kami berkumpul dan bercerita","Saat mereka mendukung diam-diam","Saat ada yang mengingatkan dan menjaga","Dalam hal-hal kecil setiap hari"]],
  ["Apa yang ingin lebih sering kamu lakukan bersama orang tua?",["Menghabiskan waktu tanpa terburu-buru","Mengobrol lebih banyak","Makan bersama","Menciptakan kenangan baru"]],
  ["Doa apa yang paling ingin kamu panjatkan untuk keluarga?",["Kesehatan dan umur panjang","Kedamaian dan kebahagiaan","Selalu diberi kekuatan","Tetap saling menyayangi"]],
- ["Apa yang ingin kamu sampaikan tetapi mungkin jarang terucap?",["Terima kasih untuk semuanya","Maaf jika belum menjadi yang terbaik","Aku sayang kalian","Semoga kita selalu bersama"]]],
+ ["Apa yang ingin kamu sampaikan tetapi mungkin jarang terucap?",["Terima kasih untuk semuanya","Maaf jika belum menjadi yang terbaik","Aku sayang kalian","Semoga kita selalu bersama"]]]},
  sibling:{kicker:"A LETTER FOR MY FAVORITE LITTLE HUMAN",title:"Kalau Natal punya satu hal paling seru, apa itu?",desc:"Pilih yang paling kamu suka. Tidak ada jawaban salah!",qs:[
  ["Kalau boleh pilih hadiah Natal, kamu mau apa?",["Mainan atau barang favorit","Waktu main sepuasnya","Jalan-jalan seru","Kejutan apa saja!"]],
  ["Kegiatan Natal paling asyik menurutmu?",["Makan enak bareng keluarga","Main dan bercanda","Nonton film atau main game","Foto-foto lucu"]],
