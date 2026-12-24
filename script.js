@@ -25,7 +25,7 @@ $("replyMessage").addEventListener("input",()=>{$("charCount").textContent=`${$(
 $("replyForm").addEventListener("submit",async e=>{e.preventDefault();let msg=$("replyMessage").value.trim();if(!msg)return;let payload={name:visitor,audience:type==="parent"?"Orang Tua":"Adik",answers:picks.map((v,i)=>flows[type].qs[i][1][v]),message:msg,createdAt:new Date().toISOString()};let endpoint="https://christmas-reply.sembiringluis56.workers.dev";
 if(!endpoint){$("sendStatus").textContent="Pengiriman belum diaktifkan. Pemilik website perlu memasang endpoint sesuai panduan SETUP.md.";return}
 let btn=$("replyForm").querySelector("button");btn.disabled=true;btn.textContent="Mengirim...";
-try{let res=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});if(!res.ok)throw new Error("send failed");$("reply").classList.add("hidden");$("thanks").classList.remove("hidden");$("thanks").scrollIntoView({behavior:"smooth"})}
-catch(err){$("sendStatus").textContent="Pesan belum terkirim. Periksa koneksi lalu coba lagi."}
+try{let res=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});if(!res.ok){let detail=await res.text();throw new Error(detail||("HTTP "+res.status))}$("reply").classList.add("hidden");$("thanks").classList.remove("hidden");$("thanks").scrollIntoView({behavior:"smooth"})}
+catch(err){$("sendStatus").textContent="Pesan belum terkirim: "+String(err.message||"Periksa konfigurasi Worker").slice(0,300)}
 finally{btn.disabled=false;btn.innerHTML='Kirim pesan <span>↗</span>'}});
 $("again").onclick=()=>{type="";step=0;picks=[];$("thanks").classList.add("hidden");$("welcome").classList.remove("hidden");$("visitorName").value="";$("replyMessage").value="";$("charCount").textContent="0 / 1500";$("cover").scrollIntoView({behavior:"smooth"})};
